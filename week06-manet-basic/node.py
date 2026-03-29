@@ -47,3 +47,7 @@ if __name__ == "__main__":
     # Send a test message to neighbors
     test_message = f"Hello from node {BASE_PORT}"
     forward_message(test_message, TTL)
+
+    import time
+    while True:
+        time.sleep(1)
